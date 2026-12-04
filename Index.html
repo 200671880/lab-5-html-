@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALEXANDER'S DOG GROOMING CENTER</title>
+
+    <!-- Bootstrap CSS gives the website its layout and design -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous">
+</head>
+
+<body>
+
+<!-- HEADER: Website name and navigation links -->
+<header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+<a class="navbar-brand fw-bold" href="#home">
+    Alexander's Dog Grooming Centre
+</a>
+
+<!-- Button to open the menu on smaller screens -->
+<button class="navbar-toggler" type="button"
+   data-bs-toggle="collapse"
+   data-bs-target="#navbarNav"
+   aria-controls="navbarNav"
+   aria-expanded="false"
+   aria-label="Toggle navigation">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item">
+   <a class="nav-link active" aria-current="page" href="#home">Home</a>
+</li>
+
+<li class="nav-item">
+ <a class="nav-link" href="#services">Our Services</a>
+</li>
+
+<li class="nav-item">
+ <a class="nav-link" href="#contact">Contact Us</a>
+</li>
+</ul>
+</div>
+</div>
+ </nav>
+</header>
+
+<!-- MAIN: The main content of the website -->
+<main>
+<!-- HOME SECTION -->
+<section id="home" class="text-center py-5">
+<div class="container">
+   <h1 class="display-4">Welcome to Alexander's Dog Grooming Centre</h1>
+<p class="lead">
+   Less talks, More Actions. Top-notch grooming services.
+</p>
+<a href="#services" class="btn btn-primary btn-lg">
+   Explore My Services
+</a>
+</div>
+</section>
+
+<!-- SERVICES: Bootstrap grid for my service cards -->
+<section id="services" class="py-5 bg-light">
+<div class="container">
+   <h2 class="text-center mb-4">Our Services</h2>
+
+   <div class="row">
+<!-- Grooming Service -->
+    <div class="col-md-4">
+    <div class="card mb-4 shadow-sm">
+<img src="images/hair.webp"
+     class="card-img-top"
+     alt="Grooming Service">
+<div class="card-body">
+    <h3 class="card-title">Grooming</h3>
+<p class="card-text">
+Professional grooming services to keep your dog looking fresh and clean.</p>
+</div>
+</div>
+</div>
+
+<!-- Bathing Service -->
+<div class="col-md-4">
+<div class="card mb-4 shadow-sm">
+<img src="images/bathing.jpg"
+     class="card-img-top"
+     alt="Bathing Service">
+
+<div class="card-body">
+    <h3 class="card-title">Bathing</h3>
+<p class="card-text">
+ Gentle and thorough bathing services for all breeds but depends on the state of the dog.</p>
+</div>
+</div>
+ </div>
+
+<!-- Nail Clipping and Paw Care -->
+<div class="col-md-4">
+<div class="card mb-4 shadow-sm">
+<img src="images/nail.jpg"
+     class="card-img-top"
+     alt="Nail Clipping Service">
+
+<div class="card-body">
+    <h3 class="card-title">Nail Clipping and Paw Care</h3>
+<p class="card-text">
+    With Mr. Alexis, your dog's paws are safe and cute. lol!!!
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ASIDE: A Bootstrap alert for new customers -->
+<div class="alert alert-info alert-dismissible fade show" role="alert">
+<strong>Welcome!</strong>
+  We're excited to have you as a new customer.
+  Enjoy your first grooming experience!
+<button type="button"
+  class="btn-close"
+  data-bs-dismiss="alert"
+  aria-label="Close">
+</button>
+</div>
+
+<!-- TABLE: A simple guide to the services -->
+<section id="service-guide" class="py-5">
+<div class="container">
+    <h2 class="text-center mb-4">Services Guide</h2>
+
+<table class="table table-striped">
+<thead>
+ <tr>
+    <th scope="col">Service</th>
+    <th scope="col">Description</th>
+    <th scope="col">Price</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+    <td>Grooming</td>
+    <td>Professional grooming services to keep your dog looking fresh and clean.</td>
+    <td>$50</td>
+</tr>
+
+<tr>
+    <td>Bathing</td>
+    <td>Gentle and thorough bathing services for all breeds but depends on the state of the dog.</td>
+    <td>$30</td>
+</tr>
+
+ <tr>
+    <td>Nail Clipping and Paw Care</td>
+    <td>With Mr. Alexis, your dog's paws are safe and cute.</td>
+    <td>$15</td>
+</tr>
+</tbody>
+
+</table>
+</div>
+</section>
+
+<!-- FAQ SECTION -->
+<section id="faq" class="py-5">
+    <div class="container">
+    <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+<div class="accordion" id="faqAccordion">
+
+<!-- First FAQ -->
+  <div class="accordion-item">
+
+<h3 class="accordion-header" id="headingOne">
+<button class="accordion-button" type="button"
+    data-bs-toggle="collapse"
+    data-bs-target="#collapseOne"
+    aria-expanded="true"
+    aria-controls="collapseOne">
+ What are Our business hours?
+
+</button>
+</h3>
+
+<div id="collapseOne"
+    class="accordion-collapse collapse show"
+    role="region"
+    aria-labelledby="headingOne"
+    data-bs-parent="#faqAccordion">
+
+<div class="accordion-body">
+    Our business hours are from 9:00 AM to 6:00 PM, Monday through Sunday.
+</div>
+
+</div>
+</div>
+
+ <!-- Second FAQ -->
+<div class="accordion-item">
+<h3 class="accordion-header" id="headingTwo">
+<button class="accordion-button collapsed" type="button"
+    data-bs-toggle="collapse"
+    data-bs-target="#collapseTwo"
+    aria-expanded="false"
+    aria-controls="collapseTwo">
+    How do I book an appointment?
+</button>
+</h3>
+
+<div id="collapseTwo"
+    class="accordion-collapse collapse"
+    role="region"
+    aria-labelledby="headingTwo"
+    data-bs-parent="#faqAccordion">
+
+<div class="accordion-body">
+    You can book an appointment by calling us at (249)733-9203
+ </div>
+
+</div>
+</div>
+</div>
+ </div>
+</section>
+
+<!-- CONTACT FORM: Labels and input fields for customer details -->
+<section id="contact" class="py-5 bg-light">
+    <div class="container">
+
+<h2 class="text-center mb-4">Contact Us</h2>
+
+<p class="text-center mb-4">
+    Send us a message and we will get back to you.
+</p>
+
+<div class="row justify-content-center">
+<div class="col-12 col-md-8">
+
+<form>
+<div class="mb-3">
+<label for="customerName" class="form-label">
+     Your Name
+</label>
+
+<input type="text"
+     class="form-control"
+     id="customerName"
+     placeholder="Enter your name"
+     required>
+</div>
+
+<div class="mb-3">
+<label for="customerEmail" class="form-label">
+    Email Address
+</label>
+
+<input type="email"
+    class="form-control"
+    id="customerEmail"
+    placeholder="Enter your email"
+    required>
+</div>
+
+<div class="mb-3">
+<label for="dogName" class="form-label">
+    Dog's Name
+</label>
+
+<input type="text"
+    class="form-control"
+    id="dogName"
+    placeholder="Enter your dog's name"
+    required>
+</div>
+
+<div class="mb-3">
+<label for="bookingMessage" class="form-label">
+    Message
+</label>
+
+<textarea class="form-control"
+    id="bookingMessage"
+    rows="4"
+    placeholder="Tell us which service you need"
+    required></textarea>
+    </div>
+
+<button type="submit" class="btn btn-warning">
+    Send Request
+</button>
+
+</form>
+</div>
+</div>
+</div>
+</section>
+
+    </main>
+
+<!-- FOOTER: Website information -->
+<footer data-bs-theme="dark" class="bg-dark text-light text-center py-4">
+
+<div class="container">
+
+<p class="fw-bold mb-1">
+    Alexander's Dog Grooming Centre
+</p>
+
+<p class="mb-1">
+    Your Dog Is In A Safe Hands.
+</p>
+
+<p class="mb-1">
+    <a href="#" class="text-white me-2">Snapchat</a> |
+    <a href="#" class="text-white ms-2">Instagram</a>
+</p>
+
+<p class="mb-0">
+&copy; LAB 5 ... 2026 Alexander's Dog Grooming Centre.
+</p>
+
+</div>
+</footer>
+
+<!-- Bootstrap JavaScript bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous">
+    </script>
+</body>
+</html>
